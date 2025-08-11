@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Fix: charset meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Fix: viewport meta -->
+    <title>IP & Location Finder</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 50px;
+      }
+      .card {
+        border: 1px solid #ccc;
+        padding: 20px;
+        display: inline-block;
+        border-radius: 8px;
+        box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+      }
+      iframe {
+        margin-top: 15px;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🌍 My IP & Location</h1>
+    <div class="card">
+      <p><strong>IP Address:</strong> <span id="ip">Loading...</span></p>
+      <p><strong>City:</strong> <span id="city">Loading...</span></p>
+      <p><strong>Region:</strong> <span id="region">Loading...</span></p>
+      <p><strong>Country:</strong> <span id="country">Loading...</span></p>
+      <div id="map"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
